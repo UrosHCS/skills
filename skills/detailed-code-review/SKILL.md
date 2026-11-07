@@ -1,6 +1,6 @@
 ---
 name: detailed-code-review
-description: Detailed code review, where parallel specialist reviewers check one diff and return line-pinned findings. Use for a detailed review of a branch, a PR/MR, unstaged changes, or everything since a Git ref.
+description: Use only when a 'detailed' review is needed
 ---
 
 # Detailed Code Review

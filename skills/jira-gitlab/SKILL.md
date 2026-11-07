@@ -1,6 +1,6 @@
 ---
 name: jira-gitlab
-description: Zynca's Jira and GitLab setup, via the `acli` and `glab` CLIs. Use when creating a Jira ticket, making an MR, or working with Jira or GitLab.
+description: Instructions on using `acli` and `glab` CLIs.
 ---
 
 # Jira & GitLab

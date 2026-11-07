@@ -1,6 +1,6 @@
 ---
 name: challenge-implementation
-description: "Challenge a finished diff for a materially smaller approach to the same task: an existing mechanism, a platform feature, or parts that needn't exist. Use after implementing and before code review, or when asked whether a change is overengineered."
+description: "Use when a finished diff needs to be challenged"
 ---
 
 # Challenge Implementation

@@ -1,6 +1,6 @@
 ---
 name: apply-valid-feedback
-description: Evaluate feedback point by point, implement changes for valid points, and report decisions with reasons. Use when the user provides review feedback to triage and apply.
+description: Use when review feedback is provided to triage and apply
 ---
 
 Read the given feedback. For each point, decide: agree, partially agree, or disagree.
