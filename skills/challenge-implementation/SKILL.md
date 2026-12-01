@@ -1,6 +1,6 @@
 ---
 name: challenge-implementation
-description: "Use when a finished diff needs to be challenged"
+description: Use when a finished diff needs to be challenged
 ---
 
 # Challenge Implementation
