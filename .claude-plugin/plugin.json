@@ -4,5 +4,6 @@
   "description": "Uros's personal workflow skills",
   "author": {
     "name": "Uros"
-  }
+  },
+  "skills": ["./skills/personal/", "./skills/matt-like/"]
 }
